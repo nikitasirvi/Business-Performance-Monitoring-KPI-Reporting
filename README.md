@@ -113,6 +113,10 @@ Monitor incoming and completed work volumes, review processing capacity and hand
 
 ### Operational MIS Dashboard — January 2026
 
+![Operational MIS Dashboard](./Excel_Operational_MIS_Dashboard_2026.png)
+
+### Operational MIS Dashboard — January 2026
+
 The expanded workbook contains six operational KPI cards, a weekly received-versus-completed chart and a weekly completion rate trend.
 
 ## 13. Project Files
