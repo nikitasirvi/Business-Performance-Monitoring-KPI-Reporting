@@ -1,0 +1,13 @@
+﻿KPI ID,Business Unit,KPI Category,KPI Name,Unit,Performance Direction
+KPI01,Cloud Operations,Cost Management,Infrastructure Cost,USD,Lower is better
+KPI02,Cloud Operations,Efficiency,Incident Resolution Time,Hours,Lower is better
+KPI03,Cloud Operations,Reliability,System Uptime,%,Higher is better
+KPI04,Customer Success,Customer Experience,Customer Satisfaction,Score / 5,Higher is better
+KPI05,Customer Success,Responsiveness,First Response Time,Hours,Lower is better
+KPI06,Customer Success,Retention,Customer Retention,%,Higher is better
+KPI07,IT Support,Customer Experience,Customer Satisfaction,Score / 5,Higher is better
+KPI08,IT Support,Efficiency,Average Resolution Time,Hours,Lower is better
+KPI09,IT Support,Service Delivery,SLA Compliance,%,Higher is better
+KPI10,Software Delivery,Delivery,On-Time Project Delivery,%,Higher is better
+KPI11,Software Delivery,Delivery,Sprint Completion,%,Higher is better
+KPI12,Software Delivery,Quality,Defect Rate,%,Lower is better
