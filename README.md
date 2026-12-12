@@ -151,6 +151,5 @@ Microsoft Excel, MIS reporting, data management, data consolidation, Power Query
 
 Developed through guided, AI-assisted practical learning. All datasets and results are simulated and do not represent actual organizational performance.
 
-**Project Created By:** Nikita Sirvi
 
 **Project Category:** MIS Reporting | Data Management | Microsoft Excel | Power Query | KPI Monitoring
