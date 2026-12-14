@@ -46,7 +46,7 @@ The simulated technology services company has four business units:
 
 ### Business KPI Dataset
 
-The KPI dataset contains 144 observations across four business units and 12 unique KPI names.
+The KPI dataset contains 144 observations across four business units and 11 unique KPI names.
 
 Key columns include:
 
@@ -310,7 +310,7 @@ The operational MIS dashboard contains six KPI cards, a weekly received-versus-c
 
 | File | Description |
 |---|---|
-| `01_Raw_Data.xlsx` | Raw business and operational data workbook |
+| `01_Raw_Data.xlsx` | Original 2025 business KPI source workbook |
 | `02_Excel_MIS.xlsx` | Final expanded Excel MIS and KPI reporting workbook |
 | `Business_Unit_Master.csv` | Business unit reference dataset |
 | `Daily_Operational_Records.csv` | Operational MIS source dataset |
